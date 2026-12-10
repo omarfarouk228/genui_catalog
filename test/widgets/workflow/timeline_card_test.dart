@@ -1,6 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:genui_catalog/src/items/workflow/timeline_card_item.dart';
 import 'package:genui_catalog/src/widgets/workflow/timeline_card.dart';
+
 import '../../helpers.dart';
 
 void main() {

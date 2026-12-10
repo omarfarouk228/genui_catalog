@@ -18,9 +18,8 @@ class TimelineCardWidget extends StatelessWidget {
             if (title != null && title!.isNotEmpty) ...[
               Text(
                 title!,
-                style: Theme.of(
-                  context,
-                ).textTheme.titleMedium?.copyWith(fontWeight: FontWeight.bold),
+                style: Theme.of(context).textTheme.titleMedium
+                    ?.copyWith(fontWeight: FontWeight.bold),
               ),
               const SizedBox(height: 16),
             ],

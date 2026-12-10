@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:genui_catalog_example/models/preset.dart';
+
 import '../widgets/catalog_demo_screen.dart';
 
 class WorkflowScreen extends StatelessWidget {
@@ -9,8 +10,7 @@ class WorkflowScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return CatalogDemoScreen(
       catalogName: 'WorkflowCatalog',
-      subtitle:
-          'Timelines, status badges, and step navigators — for process-driven UIs.',
+      subtitle: 'Timelines, status badges, and step navigators — for process-driven UIs.',
       componentCount: 3,
       accentColor: const Color(0xFFFF9800),
       icon: Icons.account_tree_rounded,

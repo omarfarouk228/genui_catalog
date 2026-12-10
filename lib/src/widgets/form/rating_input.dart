@@ -79,9 +79,8 @@ class _RatingInputWidgetState extends State<RatingInputWidget> {
             if (widget.title != null && widget.title!.isNotEmpty) ...[
               Text(
                 widget.title!,
-                style: Theme.of(
-                  context,
-                ).textTheme.titleMedium?.copyWith(fontWeight: FontWeight.bold),
+                style: Theme.of(context).textTheme.titleMedium
+                    ?.copyWith(fontWeight: FontWeight.bold),
               ),
               const SizedBox(height: 8),
             ],

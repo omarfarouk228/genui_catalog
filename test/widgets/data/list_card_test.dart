@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:genui_catalog/src/items/data/list_card_item.dart';
 import 'package:genui_catalog/src/widgets/data/list_card.dart';
+
 import '../../helpers.dart';
 
 void main() {

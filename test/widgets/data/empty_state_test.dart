@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:genui_catalog/src/items/data/empty_state_item.dart';
 import 'package:genui_catalog/src/widgets/data/empty_state.dart';
+
 import '../../helpers.dart';
 
 void main() {

@@ -30,9 +30,8 @@ class DataTableWidget extends StatelessWidget {
               padding: const EdgeInsets.fromLTRB(16, 16, 16, 8),
               child: Text(
                 title!,
-                style: Theme.of(
-                  context,
-                ).textTheme.titleMedium?.copyWith(fontWeight: FontWeight.bold),
+                style: Theme.of(context).textTheme.titleMedium
+                    ?.copyWith(fontWeight: FontWeight.bold),
               ),
             ),
           Semantics(
@@ -70,9 +69,9 @@ class DataTableWidget extends StatelessWidget {
                       final row = rows[index];
                       Color? rowColor;
                       if (striped && index.isOdd) {
-                        rowColor = Theme.of(
-                          context,
-                        ).colorScheme.surfaceContainerLow;
+                        rowColor = Theme.of(context)
+                            .colorScheme
+                            .surfaceContainerLow;
                       }
                       return DataRow(
                         color: rowColor != null

@@ -68,9 +68,8 @@ class ProfileCardWidget extends StatelessWidget {
               ExcludeSemantics(
                 child: Text(
                   name,
-                  style: Theme.of(context).textTheme.titleMedium?.copyWith(
-                    fontWeight: FontWeight.bold,
-                  ),
+                  style: Theme.of(context).textTheme.titleMedium
+                      ?.copyWith(fontWeight: FontWeight.bold),
                   textAlign: TextAlign.center,
                 ),
               ),
@@ -101,9 +100,9 @@ class ProfileCardWidget extends StatelessWidget {
                             label,
                             style: TextStyle(
                               fontSize: 13,
-                              color: Theme.of(
-                                context,
-                              ).colorScheme.onSurfaceVariant,
+                              color: Theme.of(context)
+                                  .colorScheme
+                                  .onSurfaceVariant,
                             ),
                           ),
                           Text(

@@ -2,6 +2,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:flutter/material.dart';
 import 'package:genui_catalog/src/items/data/data_table_item.dart';
 import 'package:genui_catalog/src/widgets/data/data_table_widget.dart';
+
 import '../../helpers.dart';
 
 void main() {

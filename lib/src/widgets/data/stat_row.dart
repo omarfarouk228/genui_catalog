@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+
 import '../../utils/color_utils.dart';
 import '../../utils/icon_utils.dart';
 
@@ -91,9 +92,8 @@ class _StatCard extends StatelessWidget {
                 ExcludeSemantics(
                   child: Text(
                     value,
-                    style: Theme.of(context).textTheme.titleLarge?.copyWith(
-                      fontWeight: FontWeight.bold,
-                    ),
+                    style: Theme.of(context).textTheme.titleLarge
+                        ?.copyWith(fontWeight: FontWeight.bold),
                     textAlign: TextAlign.center,
                   ),
                 ),

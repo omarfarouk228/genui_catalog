@@ -1,5 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:genui_catalog/src/widgets/data/chart_card.dart';
+
 import '../../helpers.dart';
 
 void main() {

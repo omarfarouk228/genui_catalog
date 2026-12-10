@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:genui_catalog_example/utils/constants.dart';
 import 'package:url_launcher/url_launcher.dart';
+
 import 'screens/home_screen.dart';
 import 'screens/ai_demo_screen.dart';
 import 'screens/data_screen.dart';

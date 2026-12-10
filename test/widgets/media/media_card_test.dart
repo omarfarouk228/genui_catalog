@@ -1,6 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:genui_catalog/src/items/media/media_card_item.dart';
 import 'package:genui_catalog/src/widgets/media/media_card.dart';
+
 import '../../helpers.dart';
 
 void main() {

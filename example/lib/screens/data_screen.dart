@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:genui_catalog_example/models/preset.dart';
+
 import '../widgets/catalog_demo_screen.dart';
 
 class DataScreen extends StatelessWidget {
@@ -9,8 +10,7 @@ class DataScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return CatalogDemoScreen(
       catalogName: 'DataCatalog',
-      subtitle:
-          'KPI metrics, charts, tables, stat rows, lists, and empty states — for data-rich dashboards.',
+      subtitle: 'KPI metrics, charts, tables, stat rows, lists, and empty states — for data-rich dashboards.',
       componentCount: 6,
       accentColor: const Color(0xFF2196F3),
       icon: Icons.bar_chart_rounded,

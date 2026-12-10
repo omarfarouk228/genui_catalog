@@ -74,7 +74,7 @@ class A2uiHarness {
           'surfaceId': testSurfaceId,
           'catalogId': BasicCatalog.v1_0Id,
           'components': [
-            for (final c in components) {'catalogId': testCatalogId, ...c},
+            for (final c in components) {'@catalogId': testCatalogId, ...c},
           ],
           'dataModel': ?dataModel,
         },
