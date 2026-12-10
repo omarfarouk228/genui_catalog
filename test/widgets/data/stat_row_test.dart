@@ -1,6 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:genui_catalog/src/items/data/stat_row_item.dart';
 import 'package:genui_catalog/src/widgets/data/stat_row.dart';
+
 import '../../helpers.dart';
 
 void main() {

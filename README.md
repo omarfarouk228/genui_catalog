@@ -10,7 +10,7 @@
 
 A catalog of **17 high-level UI components** (plus `Column` / `Row` layout containers) for [A2UI](https://a2ui.org/), rendered with [`a2ui_flutter`](https://pub.dev/packages/a2ui_flutter). Each component ships with its JSON schema, widget binding, event handling, data model bindings, dark/light mode support, and screen-reader semantics — ready to drop into any A2UI-powered Flutter app.
 
-> **Requires** [`a2ui_flutter`](https://pub.dev/packages/a2ui_flutter) `^0.3.0` and [`a2ui_core`](https://pub.dev/packages/a2ui_core) `^0.7.0` (A2UI protocol v1.0).
+> **Requires** [`a2ui_flutter`](https://pub.dev/packages/a2ui_flutter) `^0.6.0` and [`a2ui_core`](https://pub.dev/packages/a2ui_core) `^0.10.0` (A2UI protocol v1.0).
 >
 > The [`genui`](https://pub.dev/packages/genui) package is discontinued and replaced by `a2ui_core` + `a2ui_flutter` + `a2ui_agent`. Versions `0.5.x` of this package are the last ones for `genui`; see [Migrating from 0.5 (genui)](#migrating-from-05-genui).
 
@@ -20,11 +20,11 @@ A catalog of **17 high-level UI components** (plus `Column` / `Row` layout conta
 
 ```yaml
 dependencies:
-  a2ui_core: ^0.7.0
-  a2ui_flutter: ^0.3.0
+  a2ui_core: ^0.10.0
+  a2ui_flutter: ^0.6.0
   genui_catalog: ^0.6.0
   # To prompt a model and parse its replies in the app:
-  a2ui_agent: ^0.3.0
+  a2ui_agent: ^0.6.0
 ```
 
 ---
@@ -58,7 +58,7 @@ processor.processMessages(messagesFromTheAgent);
 A2uiSurface(surface: surface);
 ```
 
-The agent names the catalog in `createSurface.catalogId` (or in each component's `catalogId`) with `GenUICatalog.catalogId`.
+The agent names the catalog in `createSurface.catalogId` (or in each component's `@catalogId`) with `GenUICatalog.catalogId`.
 
 To prompt a model from the app, `a2ui_agent` builds the system prompt from the catalogs (the JSON Schema of every component plus `GenUICatalog.instructions`) and parses the streamed reply into A2UI messages:
 
@@ -179,7 +179,7 @@ jsonEncode(GenUICatalog.all.toJson());
 
 | 0.5 (genui) | 0.6 (A2UI) |
 | --- | --- |
-| `genui: ^0.10.3` | `a2ui_core: ^0.7.0`, `a2ui_flutter: ^0.3.0` (+ `a2ui_agent: ^0.3.0`) |
+| `genui: ^0.10.3` | `a2ui_core: ^0.10.0`, `a2ui_flutter: ^0.6.0` (+ `a2ui_agent: ^0.6.0`) |
 | `SurfaceController(catalogs: [GenUICatalog.all])` | `MessageProcessor(catalogs: [basicCatalog(), GenUICatalog.all])` |
 | `Surface(surfaceContext: controller.contextFor(id))` | `A2uiSurface(surface: processor.model.getSurface(id)!)` |
 | `PromptBuilder.chat(catalog: ...)` | `A2uiGenerator(...).createProcessor(...).promptSnippet` |

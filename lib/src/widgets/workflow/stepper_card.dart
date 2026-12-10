@@ -62,9 +62,8 @@ class _StepperCardWidgetState extends State<StepperCardWidget> {
             if (widget.title != null && widget.title!.isNotEmpty) ...[
               Text(
                 widget.title!,
-                style: Theme.of(
-                  context,
-                ).textTheme.titleMedium?.copyWith(fontWeight: FontWeight.bold),
+                style: Theme.of(context).textTheme.titleMedium
+                    ?.copyWith(fontWeight: FontWeight.bold),
               ),
               const SizedBox(height: 16),
             ],
@@ -120,9 +119,9 @@ class _StepperCardWidgetState extends State<StepperCardWidget> {
                                           ? Icon(
                                               Icons.check,
                                               size: 16,
-                                              color: Theme.of(
-                                                context,
-                                              ).colorScheme.onPrimary,
+                                              color: Theme.of(context)
+                                                  .colorScheme
+                                                  .onPrimary,
                                             )
                                           : Text(
                                               '${index + 1}',
@@ -149,9 +148,9 @@ class _StepperCardWidgetState extends State<StepperCardWidget> {
                               height: 2,
                               color: index < _currentStep
                                   ? primary
-                                  : Theme.of(
-                                      context,
-                                    ).colorScheme.outlineVariant,
+                                  : Theme.of(context)
+                                        .colorScheme
+                                        .outlineVariant,
                             ),
                           ),
                       ],
@@ -165,9 +164,8 @@ class _StepperCardWidgetState extends State<StepperCardWidget> {
             if (_currentStep < steps.length) ...[
               Text(
                 steps[_currentStep]['title'] as String? ?? '',
-                style: Theme.of(
-                  context,
-                ).textTheme.titleSmall?.copyWith(fontWeight: FontWeight.bold),
+                style: Theme.of(context).textTheme.titleSmall
+                    ?.copyWith(fontWeight: FontWeight.bold),
               ),
               const SizedBox(height: 8),
               Text(

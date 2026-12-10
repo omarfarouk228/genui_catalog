@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:fl_chart/fl_chart.dart';
+
 import '../../utils/color_utils.dart';
 
 class ChartCardWidget extends StatelessWidget {
@@ -31,9 +32,8 @@ class ChartCardWidget extends StatelessWidget {
           children: [
             Text(
               title,
-              style: Theme.of(
-                context,
-              ).textTheme.titleMedium?.copyWith(fontWeight: FontWeight.bold),
+              style: Theme.of(context).textTheme.titleMedium
+                  ?.copyWith(fontWeight: FontWeight.bold),
             ),
             const SizedBox(height: 16),
             SizedBox(height: 220, child: _buildChart(context)),
@@ -164,9 +164,8 @@ class ChartCardWidget extends StatelessWidget {
           drawVerticalLine: false,
           horizontalInterval: 1,
           getDrawingHorizontalLine: (value) => FlLine(
-            color: Theme.of(
-              context,
-            ).colorScheme.outlineVariant.withValues(alpha: 0.5),
+            color: Theme.of(context).colorScheme.outlineVariant
+                .withValues(alpha: 0.5),
             strokeWidth: 1,
           ),
         ),
@@ -238,9 +237,8 @@ class ChartCardWidget extends StatelessWidget {
           show: true,
           drawVerticalLine: false,
           getDrawingHorizontalLine: (value) => FlLine(
-            color: Theme.of(
-              context,
-            ).colorScheme.outlineVariant.withValues(alpha: 0.5),
+            color: Theme.of(context).colorScheme.outlineVariant
+                .withValues(alpha: 0.5),
             strokeWidth: 1,
           ),
         ),

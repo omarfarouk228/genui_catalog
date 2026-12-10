@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+
 import '../../utils/icon_utils.dart';
 
 class EmptyStateWidget extends StatelessWidget {

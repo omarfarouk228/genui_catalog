@@ -2,6 +2,7 @@ import 'package:a2ui_core/a2ui_core.dart' show A2uiValidationError;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:genui_catalog/src/items/data/kpi_card_item.dart';
 import 'package:genui_catalog/src/widgets/data/kpi_card.dart';
+
 import '../../helpers.dart';
 
 void main() {

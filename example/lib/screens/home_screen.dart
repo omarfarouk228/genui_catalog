@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:genui_catalog_example/utils/constants.dart';
 import 'package:url_launcher/url_launcher.dart';
+
 import '../main.dart' show AppShellState;
 import '../services/api_key_provider.dart';
 
@@ -433,10 +434,8 @@ class _SectionTitle extends StatelessWidget {
       children: [
         Text(
           title,
-          style: Theme.of(context).textTheme.titleLarge?.copyWith(
-            fontWeight: FontWeight.w800,
-            letterSpacing: -0.4,
-          ),
+          style: Theme.of(context).textTheme.titleLarge
+              ?.copyWith(fontWeight: FontWeight.w800, letterSpacing: -0.4),
         ),
         const SizedBox(width: 10),
         Container(

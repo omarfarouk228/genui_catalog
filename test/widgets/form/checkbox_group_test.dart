@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:genui_catalog/src/items/form/checkbox_group_item.dart';
 import 'package:genui_catalog/src/widgets/form/checkbox_group.dart';
+
 import '../../helpers.dart';
 
 void main() {

@@ -23,7 +23,7 @@ class WorkflowCatalog {
   /// Names of all components in this catalog.
   static List<String> get itemNames => items.map((i) => i.name).toList();
 
-  /// Catalog ID agents put in a component's `catalogId`.
+  /// Catalog ID agents put in a component's `@catalogId`.
   static const String catalogId =
       'https://github.com/omarfarouk228/genui_catalog/catalogs/workflow/v1';
 

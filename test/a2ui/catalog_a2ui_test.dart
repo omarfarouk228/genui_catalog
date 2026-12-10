@@ -208,19 +208,19 @@ void main() {
           {
             'id': 'root',
             'component': 'Column',
-            'catalogId': BasicCatalog.v1_0Id,
+            '@catalogId': BasicCatalog.v1_0Id,
             'children': ['stars', 'send'],
           },
           {
             'id': 'stars',
             'component': 'RatingInput',
-            'catalogId': FormCatalog.catalogId,
+            '@catalogId': FormCatalog.catalogId,
             'value': {'@path': '/rating'},
           },
           {
             'id': 'send',
             'component': 'Button',
-            'catalogId': BasicCatalog.v1_0Id,
+            '@catalogId': BasicCatalog.v1_0Id,
             'child': 'label',
             'action': {
               'event': {
@@ -234,7 +234,7 @@ void main() {
           {
             'id': 'label',
             'component': 'Text',
-            'catalogId': BasicCatalog.v1_0Id,
+            '@catalogId': BasicCatalog.v1_0Id,
             'text': 'Send',
           },
         ],
@@ -258,21 +258,21 @@ void main() {
           {
             'id': 'root',
             'component': 'Column',
-            'catalogId': GenUICatalog.catalogId,
+            '@catalogId': GenUICatalog.catalogId,
             'spacing': 8,
             'children': ['a', 'b'],
           },
           {
             'id': 'a',
             'component': 'StatusBadge',
-            'catalogId': GenUICatalog.catalogId,
+            '@catalogId': GenUICatalog.catalogId,
             'label': 'One',
             'status': 'success',
           },
           {
             'id': 'b',
             'component': 'Text',
-            'catalogId': BasicCatalog.v1_0Id,
+            '@catalogId': BasicCatalog.v1_0Id,
             'text': 'Two',
           },
         ],

@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:a2ui_flutter/a2ui_flutter.dart';
 import 'package:genui_catalog_example/models/preset.dart';
+
 import '../services/ai_service.dart';
 import '../services/api_key_provider.dart';
 
@@ -188,8 +189,7 @@ class _CatalogDemoScreenState extends State<CatalogDemoScreen> {
       return _EmptyState(
         icon: Icons.vpn_key_outlined,
         title: 'API key required',
-        subtitle:
-            'Add your Gemini API key on the Home screen to enable the interactive demo.',
+        subtitle: 'Add your Gemini API key on the Home screen to enable the interactive demo.',
         accentColor: colorScheme.primary,
       );
     }
@@ -262,9 +262,8 @@ class _CatalogDemoScreenState extends State<CatalogDemoScreen> {
             const SizedBox(width: 6),
             Text(
               'Rendered via A2UI · ${widget.catalogName}',
-              style: Theme.of(context).textTheme.labelSmall?.copyWith(
-                color: colorScheme.onSurfaceVariant,
-              ),
+              style: Theme.of(context).textTheme.labelSmall
+                  ?.copyWith(color: colorScheme.onSurfaceVariant),
             ),
           ],
         ),
@@ -372,9 +371,8 @@ class _CatalogHeader extends StatelessWidget {
                 const SizedBox(height: 4),
                 Text(
                   subtitle,
-                  style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                    color: colorScheme.onSurfaceVariant,
-                  ),
+                  style: Theme.of(context).textTheme.bodySmall
+                      ?.copyWith(color: colorScheme.onSurfaceVariant),
                 ),
               ],
             ),
@@ -433,9 +431,8 @@ class _EmptyState extends StatelessWidget {
           const SizedBox(height: 8),
           Text(
             subtitle,
-            style: Theme.of(context).textTheme.bodySmall?.copyWith(
-              color: colorScheme.onSurfaceVariant,
-            ),
+            style: Theme.of(context).textTheme.bodySmall
+                ?.copyWith(color: colorScheme.onSurfaceVariant),
             textAlign: TextAlign.center,
           ),
         ],
